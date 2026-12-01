@@ -1,10 +1,6 @@
-﻿# PHA 2030
+[![arckhe-pha2030-aula — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-pha2030-aula/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# PHA 2030
 
 Curso e materiais do projeto **PHA 2030 | Da Capacitacao a Transformacao**.
 
@@ -49,17 +45,10 @@ Os materiais centrais usados na estruturacao do curso estao em `doc/`, com desta
 - `doc/workshop-2h.md`
 - `doc/slides.md`
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/50-pha-2030-da-capacitacao-a-transformacao/)
-- [Guia: como aprender inteligência artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pha2030-aula/cursos/50-pha-2030-da-capacitacao-a-transformacao/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pha2030-aula/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pha2030-aula/cursos/)
+<!-- /arckhe-backlink:v1 -->
