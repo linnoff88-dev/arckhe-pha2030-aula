@@ -48,7 +48,7 @@ Os materiais centrais usados na estruturacao do curso estao em `doc/`, com desta
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pha2030-aula/cursos/50-pha-2030-da-capacitacao-a-transformacao/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pha2030-aula/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pha2030-aula/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-pha2030-aula/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-pha2030-aula/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-pha2030-aula/)
 <!-- /arckhe-backlink:v1 -->
